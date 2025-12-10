@@ -80,3 +80,7 @@ dependencies {
     implementation("androidx.activity:activity:1.7.0")
     implementation("androidx.fragment:fragment:1.5.7")
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named("preBuild") { dependsOn(rootProject.tasks.named("startApi")) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
